@@ -443,7 +443,9 @@
     h1{font-size:clamp(27px,7.9vw,34px);letter-spacing:-.05em}
     h1 .l2{margin-top:4px}
     .lede{font-size:14px}
-    .cta-row .btn{width:100%}
+    .cta-row{flex-wrap:nowrap}
+    .cta-row .btn-main{flex:1 1 auto;padding:17px 14px;font-size:15px}
+    .cta-row .btn-line{flex:0 0 auto;padding:17px 15px;font-size:14px}
     .figures{max-width:none}
     .fig b{font-size:25px}
     .fig span{font-size:11px}
@@ -1251,6 +1253,8 @@
     shown = true;
     var typedPlate = plateInput ? plateInput.value.trim() : "";
     if (form) form.style.display = "none";
+    var fhead = document.querySelector(".form-card .fhead");
+    if (fhead) fhead.style.display = "none";
     if (doneBox) {
       doneBox.style.display = "block";
       doneBox.scrollIntoView({ behavior: "smooth", block: "start" });
