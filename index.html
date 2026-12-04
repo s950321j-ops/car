@@ -4,38 +4,46 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>번호 없는 내 차 진짜 견적소 | 전화번호 안 받습니다</title>
-<meta name="description" content="전화번호 안 받습니다. 차량 정보와 차량번호만 남기면 10년 경력 딜러가 직접 조회해, 이 홈페이지에서 차량번호로 바로 예상 매입가를 확인하실 수 있습니다. 영업전화 0통, 인천·경기·전국 무료 출장 & 탁송.">
+<meta name="description" content="전화번호 안 받습니다. 차량 정보와 차량번호만 남기면 10년 경력 딜러가 직접 조회해, 이 홈페이지에서 차량번호로 바로 예상 매입가를 확인하실 수 있습니다. 영업전화 0통, 인천·경기·전국 출장 & 탁송 가능.">
 <meta property="og:title" content="번호 없는 내 차 진짜 견적소">
 <meta property="og:description" content="전화번호 안 받습니다. 차량번호만 남기면 내 차 '진짜 매입가'를 홈페이지에서 바로 확인하세요. 영업전화 0통 · 10년 경력 딜러 직접 매입.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0B1220">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1220'/%3E%3Cpath d='M14 38l3-9c.6-2 2.4-3.3 4.5-3.3h21c2.1 0 3.9 1.3 4.5 3.3l3 9' stroke='%23E8C173' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Crect x='11' y='37' width='42' height='10' rx='4' fill='%23E8C173'/%3E%3Ccircle cx='20' cy='47' r='3.4' fill='%230B1220'/%3E%3Ccircle cx='44' cy='47' r='3.4' fill='%230B1220'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231D4ED8'/%3E%3Cpath d='M14 38l3-9c.6-2 2.4-3.3 4.5-3.3h21c2.1 0 3.9 1.3 4.5 3.3l3 9' stroke='%23FFFFFF' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Crect x='11' y='37' width='42' height='10' rx='4' fill='%23FFFFFF'/%3E%3Ccircle cx='20' cy='47' r='3.4' fill='%231D4ED8'/%3E%3Ccircle cx='44' cy='47' r='3.4' fill='%231D4ED8'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
   :root{
-    --navy-900:#070C15;
-    --navy-800:#0B1220;
-    --navy-700:#111A2B;
-    --line:rgba(255,255,255,.10);
-    --gold:#E8C173;
-    --gold-strong:#D9A94E;
-    --gold-soft:rgba(232,193,115,.13);
-    --emerald:#3ED9A4;
-    --emerald-soft:rgba(62,217,164,.13);
+    --blue-700:#1D4ED8;
+    --blue-600:#2563EB;
+    --blue-500:#3B82F6;
+    --blue-50:#EFF6FF;
+    --blue-100:#DBEAFE;
+    --blue-line:#BFDBFE;
+    --ink:#0F172A;
+    --body:#334155;
+    --muted:#475569;
+    --muted-2:#64748B;
+    --line:#E2E8F0;
+    --line-strong:#CBD5E1;
+    --surface:#FFFFFF;
+    --surface-2:#F8FAFC;
+    --surface-3:#F1F5F9;
+    --emerald:#059669;
+    --emerald-strong:#047857;
+    --emerald-bg:#ECFDF5;
+    --emerald-line:#A7F3D0;
     --kakao:#FEE500;
-    --ink:#EEF2F8;
-    --muted:#AEBACD;
-    --muted-2:#8A97AC;
     --radius:18px;
-    --shadow:0 24px 60px -20px rgba(0,0,0,.75);
+    --shadow-sm:0 1px 2px rgba(15,23,42,.06);
+    --shadow:0 18px 44px -24px rgba(15,23,42,.28);
   }
   *{box-sizing:border-box;margin:0;padding:0}
   [hidden]{display:none!important}
   html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
   body{
-    background:var(--navy-800);
-    color:var(--ink);
+    background:var(--surface);
+    color:var(--body);
     font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
     font-size:17px;
     line-height:1.7;
@@ -44,7 +52,7 @@
     -webkit-font-smoothing:antialiased;
     overflow-x:hidden;
   }
-  ::selection{background:var(--gold);color:#0B1220}
+  ::selection{background:var(--blue-100);color:var(--ink)}
   a{color:inherit;text-decoration:none}
   .wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
   .narrow{max-width:860px}
@@ -52,88 +60,92 @@
   /* ---------- top ---------- */
   .topbar{
     position:sticky;top:0;z-index:50;
-    background:rgba(7,12,21,.86);
+    background:rgba(255,255,255,.92);
     backdrop-filter:saturate(160%) blur(14px);
     -webkit-backdrop-filter:saturate(160%) blur(14px);
     border-bottom:1px solid var(--line);
   }
-  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:10px}
-  .brand{display:flex;align-items:center;gap:9px;font-weight:800;letter-spacing:-.03em;font-size:16px;flex:0 0 auto}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:10px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.03em;font-size:16px;color:var(--ink);flex:0 0 auto}
   .brand .mark{
-    width:32px;height:32px;border-radius:9px;
-    background:linear-gradient(145deg,#1B2942,#0E1726);
-    border:1px solid rgba(232,193,115,.35);
+    width:34px;height:34px;border-radius:10px;
+    background:linear-gradient(145deg,#3B82F6,#1D4ED8);
     display:grid;place-items:center;flex:0 0 auto;
+    box-shadow:0 6px 14px -6px rgba(37,99,235,.6);
   }
-  .brand .mark svg{width:19px;height:19px}
-  .brand small{display:block;font-size:11px;font-weight:600;color:var(--muted-2);letter-spacing:.02em;line-height:1.2;margin-top:2px}
+  .brand .mark svg{width:20px;height:20px}
+  .brand small{display:block;font-size:11.5px;font-weight:600;color:var(--muted-2);letter-spacing:.01em;line-height:1.2;margin-top:2px}
   .top-right{display:flex;align-items:center;gap:8px}
   .top-link{
-    font-size:14px;font-weight:700;color:#CBD5E3;
-    padding:9px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.12);
+    font-size:14px;font-weight:700;color:var(--blue-700);
+    padding:9px 14px;border-radius:999px;border:1px solid var(--blue-line);
+    background:var(--blue-50);
     white-space:nowrap;
   }
-  .top-link:hover{background:rgba(255,255,255,.05)}
+  .top-link:hover{background:#E0EDFF}
   .top-cta{
-    font-size:14px;font-weight:800;color:#0B1220;
-    background:linear-gradient(180deg,#F2D391,var(--gold-strong));
-    padding:10px 16px;border-radius:999px;white-space:nowrap;
-    box-shadow:0 8px 22px -8px rgba(232,193,115,.6);
+    font-size:14px;font-weight:800;color:#FFFFFF;
+    background:linear-gradient(180deg,var(--blue-600),var(--blue-700));
+    padding:11px 18px;border-radius:999px;white-space:nowrap;
+    box-shadow:0 8px 20px -10px rgba(37,99,235,.75);
   }
+  .top-cta:hover{filter:brightness(1.05)}
 
   /* ---------- hero ---------- */
   .hero{
     position:relative;overflow:hidden;
-    padding:60px 0 52px;
+    padding:62px 0 54px;
     background:
-      radial-gradient(900px 460px at 50% -8%, rgba(232,193,115,.16), transparent 70%),
-      radial-gradient(700px 420px at 88% 22%, rgba(62,217,164,.10), transparent 70%),
-      linear-gradient(180deg,#0B1220 0%,#0A111D 60%,#0B1220 100%);
+      radial-gradient(820px 420px at 50% -10%, rgba(37,99,235,.10), transparent 70%),
+      radial-gradient(620px 380px at 92% 16%, rgba(16,185,129,.07), transparent 70%),
+      linear-gradient(180deg,#F8FAFC 0%,#FFFFFF 72%);
+    border-bottom:1px solid var(--line);
   }
   .hero::before{
     content:"";position:absolute;inset:0;
     background-image:
-      linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
-      linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+      linear-gradient(rgba(15,23,42,.045) 1px,transparent 1px),
+      linear-gradient(90deg,rgba(15,23,42,.045) 1px,transparent 1px);
     background-size:56px 56px;
-    mask-image:radial-gradient(circle at 50% 30%,#000 0%,transparent 72%);
-    -webkit-mask-image:radial-gradient(circle at 50% 30%,#000 0%,transparent 72%);
+    mask-image:radial-gradient(circle at 50% 26%,#000 0%,transparent 70%);
+    -webkit-mask-image:radial-gradient(circle at 50% 26%,#000 0%,transparent 70%);
     pointer-events:none;
   }
   .hero .wrap{position:relative;text-align:center}
   .eyebrow{
     display:inline-flex;align-items:center;gap:8px;
-    font-size:13.5px;font-weight:700;
-    color:var(--gold);
-    background:var(--gold-soft);
-    border:1px solid rgba(232,193,115,.28);
-    padding:8px 15px;border-radius:999px;
+    font-size:13.5px;font-weight:800;
+    color:var(--blue-700);
+    background:var(--blue-50);
+    border:1px solid var(--blue-line);
+    padding:8px 16px;border-radius:999px;
     margin-bottom:22px;
   }
-  .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--emerald);box-shadow:0 0 0 4px rgba(62,217,164,.15)}
+  .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--emerald);box-shadow:0 0 0 4px rgba(5,150,105,.15)}
   h1{
     font-size:clamp(30px,5.2vw,54px);
     line-height:1.24;
     font-weight:900;
     letter-spacing:-.045em;
+    color:var(--ink);
   }
-  h1 .line1{display:block;color:#F4F7FC}
-  h1 .line2{display:block;margin-top:8px;color:#C6D0DE;font-weight:800}
+  h1 .line1{display:block;color:var(--ink)}
+  h1 .line2{display:block;margin-top:8px;color:#334155;font-weight:800}
   h1 em{
-    font-style:normal;color:var(--gold);
+    font-style:normal;color:var(--blue-700);
     position:relative;white-space:nowrap;
   }
   h1 em::after{
-    content:"";position:absolute;left:-2px;right:-2px;bottom:2px;height:10px;
-    background:linear-gradient(90deg,rgba(232,193,115,.35),rgba(232,193,115,0));
+    content:"";position:absolute;left:-2px;right:-2px;bottom:2px;height:12px;
+    background:linear-gradient(90deg,rgba(37,99,235,.20),rgba(37,99,235,.05));
     border-radius:3px;z-index:-1;
   }
   .sub{
-    margin:22px auto 0;max-width:680px;
+    margin:22px auto 0;max-width:690px;
     font-size:clamp(15.5px,2.1vw,18px);
     color:var(--muted);line-height:1.8;
   }
-  .sub b{color:#E9EEF6;font-weight:700}
+  .sub b{color:var(--ink);font-weight:800}
   .hero-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:30px}
   .btn{
     display:inline-flex;align-items:center;justify-content:center;gap:9px;
@@ -142,24 +154,25 @@
     transition:transform .16s ease,box-shadow .16s ease,filter .16s ease;
     text-align:center;
   }
-  .btn-gold{
-    color:#10161f;
-    background:linear-gradient(180deg,#F6DCA3,#DCAE55);
-    box-shadow:0 16px 34px -14px rgba(232,193,115,.75), inset 0 1px 0 rgba(255,255,255,.5);
+  .btn-primary,.btn-gold{
+    color:#FFFFFF;
+    background:linear-gradient(180deg,var(--blue-600),var(--blue-700));
+    box-shadow:0 16px 32px -16px rgba(37,99,235,.85), inset 0 1px 0 rgba(255,255,255,.18);
   }
-  .btn-gold:hover{transform:translateY(-2px);filter:brightness(1.04)}
-  .btn-gold:active{transform:translateY(0)}
+  .btn-primary:hover,.btn-gold:hover{transform:translateY(-2px);filter:brightness(1.06)}
+  .btn-primary:active,.btn-gold:active{transform:translateY(0)}
   .btn-kakao{
     color:#191919;background:var(--kakao);
-    box-shadow:0 14px 30px -14px rgba(254,229,0,.55);
+    box-shadow:0 12px 26px -14px rgba(229,206,0,.75);
     width:100%;
   }
   .btn-kakao:hover{transform:translateY(-2px);filter:brightness(.97)}
   .btn-ghost{
-    color:#DCE4EF;background:transparent;border:1px solid rgba(255,255,255,.16);
-    font-size:15px;padding:14px 22px;font-weight:700;
+    color:var(--blue-700);background:#FFFFFF;border:1.5px solid var(--blue-line);
+    font-size:15px;padding:14px 22px;font-weight:800;
+    box-shadow:var(--shadow-sm);
   }
-  .btn-ghost:hover{background:rgba(255,255,255,.05)}
+  .btn-ghost:hover{background:var(--blue-50);border-color:#93C5FD}
   .no-phone-note{
     display:block;margin-top:16px;font-size:14px;color:var(--muted-2);
   }
@@ -172,74 +185,78 @@
     border:1px solid var(--line);
     border-radius:16px;overflow:hidden;
     text-align:center;
+    box-shadow:var(--shadow-sm);
   }
-  .proof div{background:#0C1421;padding:17px 8px}
-  .proof b{display:block;font-size:clamp(16px,2.4vw,20px);font-weight:800;color:#F1F5FB;letter-spacing:-.03em}
-  .proof span{display:block;font-size:12.5px;color:var(--muted-2);margin-top:3px}
+  .proof div{background:#FFFFFF;padding:18px 8px}
+  .proof b{display:block;font-size:clamp(17px,2.4vw,21px);font-weight:900;color:var(--blue-700);letter-spacing:-.03em}
+  .proof span{display:block;font-size:13px;color:var(--muted-2);margin-top:3px;font-weight:600}
 
   /* ---------- sections ---------- */
   section{position:relative}
-  .sec{padding:66px 0}
-  .sec-alt{background:linear-gradient(180deg,#0A111D,#0C1522)}
+  .sec{padding:68px 0}
+  .sec-alt{background:var(--surface-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .sec-head{max-width:740px;margin:0 auto 34px;text-align:center}
   .kicker{
-    display:inline-block;font-size:13px;font-weight:800;letter-spacing:.1em;
-    color:var(--gold-strong);margin-bottom:10px;
+    display:inline-block;font-size:13px;font-weight:800;letter-spacing:.08em;
+    color:var(--blue-700);margin-bottom:10px;
   }
   h2{
-    font-size:clamp(23px,3.6vw,34px);line-height:1.35;font-weight:850;letter-spacing:-.04em;
+    font-size:clamp(23px,3.6vw,34px);line-height:1.35;font-weight:900;letter-spacing:-.04em;
+    color:var(--ink);
   }
   .sec-head p{margin-top:12px;color:var(--muted);font-size:15.5px;line-height:1.8}
+  .sec-head p b{color:var(--ink)}
 
   /* lookup */
   .lookup-card{
     max-width:720px;margin:0 auto;
-    background:
-      radial-gradient(620px 260px at 50% 0%,rgba(232,193,115,.12),transparent 72%),
-      linear-gradient(180deg,#13203A,#0D1626);
-    border:1px solid rgba(232,193,115,.30);
+    background:#FFFFFF;
+    border:2px solid var(--blue-100);
     border-radius:24px;
     padding:clamp(24px,4vw,40px);
-    box-shadow:var(--shadow);
+    box-shadow:0 24px 55px -30px rgba(30,64,175,.45);
   }
-  .lookup-card .lk-lead{text-align:center;color:#D6DFEC;font-size:15.5px;line-height:1.8;margin-bottom:22px}
+  .lookup-card .lk-lead{text-align:center;color:var(--muted);font-size:15.5px;line-height:1.8;margin-bottom:22px}
+  .lk-lead b{color:var(--ink)}
   .lk-field{display:flex;flex-direction:column;gap:10px}
-  .lk-label{font-size:16px;font-weight:800;letter-spacing:-.02em;color:#F0F4FA}
+  .lk-label{font-size:16px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
   .lk-input{
     width:100%;font-family:inherit;font-size:22px;font-weight:800;letter-spacing:.02em;
-    color:#0B1220;background:#F7F9FC;border:2px solid transparent;
+    color:var(--ink);background:#FFFFFF;border:2px solid var(--line-strong);
     border-radius:14px;padding:18px 18px;text-align:center;
     -webkit-appearance:none;appearance:none;
+    transition:border-color .15s ease,box-shadow .15s ease;
   }
-  .lk-input::placeholder{color:#98A3B4;font-weight:700;letter-spacing:.01em}
-  .lk-input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 5px rgba(232,193,115,.18)}
+  .lk-input::placeholder{color:#94A3B8;font-weight:700;letter-spacing:.01em}
+  .lk-input:focus{outline:none;border-color:var(--blue-600);box-shadow:0 0 0 5px rgba(37,99,235,.14)}
   .lk-btn{width:100%;margin-top:12px;font-size:18px;padding:19px 24px}
   .lk-hint{margin-top:12px;text-align:center;font-size:14px;color:var(--muted-2);line-height:1.7}
 
   .lk-result{margin-top:22px;display:none}
   .lk-result.show{display:block}
   .quote{
-    background:linear-gradient(180deg,#0E2233,#0B1B27);
-    border:1px solid rgba(62,217,164,.35);
+    background:var(--emerald-bg);
+    border:2px solid var(--emerald-line);
     border-radius:20px;padding:clamp(20px,3.4vw,30px);
   }
   .quote .q-cap{
     display:inline-block;font-size:13px;font-weight:800;letter-spacing:.06em;
-    color:#0B1220;background:var(--emerald);border-radius:999px;padding:4px 12px;margin-bottom:14px;
+    color:#FFFFFF;background:var(--emerald);border-radius:999px;padding:5px 13px;margin-bottom:14px;
   }
   .quote .q-price{
-    font-size:clamp(30px,6vw,44px);font-weight:900;letter-spacing:-.04em;
-    color:#EAFBF4;line-height:1.15;margin-bottom:6px;
+    font-size:clamp(30px,6vw,46px);font-weight:900;letter-spacing:-.04em;
+    color:var(--emerald-strong);line-height:1.15;margin-bottom:6px;
   }
-  .quote .q-price small{display:block;font-size:14px;font-weight:700;color:#8FC9B7;letter-spacing:0;margin-top:6px}
-  .q-rows{margin-top:16px;border-top:1px dashed rgba(255,255,255,.16);padding-top:14px;display:grid;gap:9px}
+  .quote .q-price small{display:block;font-size:14px;font-weight:700;color:#047857;letter-spacing:0;margin-top:8px}
+  .q-rows{margin-top:16px;border-top:1px dashed #6EE7B7;padding-top:14px;display:grid;gap:9px}
   .q-row{display:flex;gap:12px;font-size:16px;align-items:flex-start}
-  .q-row .k{flex:0 0 92px;color:#93A3B8;font-weight:700;font-size:14.5px;padding-top:2px}
-  .q-row .v{flex:1 1 auto;color:#F2F6FB;font-weight:750}
+  .q-row .k{flex:0 0 92px;color:#047857;font-weight:800;font-size:14.5px;padding-top:2px}
+  .q-row .v{flex:1 1 auto;color:var(--ink);font-weight:800}
   .q-note{
-    margin-top:16px;background:rgba(232,193,115,.10);border:1px solid rgba(232,193,115,.28);
-    border-radius:14px;padding:14px 16px;font-size:15.5px;color:#F3E6C9;line-height:1.75;
+    margin-top:16px;background:#FFFFFF;border:1.5px solid var(--emerald-line);
+    border-radius:14px;padding:14px 16px;font-size:15.5px;color:#134E4A;line-height:1.75;
   }
+  .q-note strong{color:var(--emerald-strong)}
   .q-actions{margin-top:18px;display:grid;gap:10px}
   .q-kakao-note{font-size:14px;color:var(--muted-2);text-align:center;line-height:1.7}
 
@@ -247,151 +264,161 @@
     border-radius:18px;padding:22px 20px;font-size:16.5px;line-height:1.85;
     text-align:center;
   }
-  .state-wait{background:rgba(232,193,115,.10);border:1px solid rgba(232,193,115,.32);color:#F4E7CB}
-  .state-none{background:rgba(255,255,255,.04);border:1px solid var(--line);color:#D3DCEA}
-  .state-err{background:rgba(255,140,120,.10);border:1px solid rgba(255,140,120,.30);color:#FFC8BC}
-  .state-box b{color:#fff}
-  .state-box .sb-title{display:block;font-size:19px;font-weight:850;letter-spacing:-.03em;margin-bottom:8px;color:#FFF6E2}
-  .state-none .sb-title{color:#E8EEF7}
-  .state-err .sb-title{color:#FFD9D0}
+  .state-wait{background:var(--blue-50);border:1.5px solid var(--blue-line);color:#1E3A8A}
+  .state-none{background:var(--surface-2);border:1.5px solid var(--line-strong);color:var(--muted)}
+  .state-err{background:#FEF2F2;border:1.5px solid #FECACA;color:#991B1B}
+  .state-box b{color:var(--ink)}
+  .state-box .sb-title{display:block;font-size:19px;font-weight:900;letter-spacing:-.03em;margin-bottom:8px;color:var(--blue-700)}
+  .state-none .sb-title{color:var(--ink)}
+  .state-err .sb-title{color:#991B1B}
 
   /* why no phone */
-  .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .card{
-    background:linear-gradient(180deg,#111B2C,#0D1624);
+    background:#FFFFFF;
     border:1px solid var(--line);border-radius:var(--radius);
-    padding:24px 22px;
+    padding:26px 22px;
+    box-shadow:var(--shadow-sm);
   }
   .card .ic{
-    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
-    background:var(--gold-soft);border:1px solid rgba(232,193,115,.22);margin-bottom:14px;
+    width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+    background:var(--blue-50);border:1px solid var(--blue-100);margin-bottom:14px;
   }
-  .card .ic svg{width:22px;height:22px}
-  .card h3{font-size:17px;font-weight:800;letter-spacing:-.03em;margin-bottom:8px}
-  .card p{font-size:15px;color:var(--muted);line-height:1.75}
+  .card .ic svg{width:23px;height:23px}
+  .card h3{font-size:18px;font-weight:800;letter-spacing:-.03em;margin-bottom:8px;color:var(--ink)}
+  .card p{font-size:15.5px;color:var(--muted);line-height:1.75}
+  .card p b{color:var(--blue-700)}
 
   /* promise box */
   .promise{
-    border:1px solid rgba(232,193,115,.30);
-    background:
-      radial-gradient(600px 240px at 12% 0%,rgba(232,193,115,.10),transparent 70%),
-      linear-gradient(180deg,#121C2E,#0C1524);
+    border:1px solid var(--blue-100);
+    background:linear-gradient(180deg,#FFFFFF,#F8FBFF);
     border-radius:22px;
     padding:clamp(24px,4vw,40px);
     box-shadow:var(--shadow);
   }
   .promise .ptag{
     display:inline-flex;align-items:center;gap:7px;
-    font-size:12.5px;font-weight:800;letter-spacing:.08em;color:var(--gold);
-    border:1px solid rgba(232,193,115,.3);border-radius:999px;padding:6px 12px;margin-bottom:16px;
+    font-size:12.5px;font-weight:800;letter-spacing:.06em;color:var(--blue-700);
+    background:var(--blue-50);border:1px solid var(--blue-line);border-radius:999px;padding:6px 13px;margin-bottom:16px;
   }
-  .promise h3{font-size:clamp(20px,3vw,26px);font-weight:850;letter-spacing:-.04em;line-height:1.45;margin-bottom:8px}
-  .promise .plead{color:var(--muted);font-size:15px;margin-bottom:22px;line-height:1.8}
+  .promise h3{font-size:clamp(20px,3vw,27px);font-weight:900;letter-spacing:-.04em;line-height:1.45;margin-bottom:8px;color:var(--ink)}
+  .promise .plead{color:var(--muted);font-size:15.5px;margin-bottom:22px;line-height:1.8}
   .promise ul{list-style:none;display:grid;gap:14px}
   .promise li{
-    display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start;
-    background:rgba(255,255,255,.03);
+    display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start;
+    background:#FFFFFF;
     border:1px solid var(--line);
-    border-radius:14px;padding:16px 18px;
+    border-radius:14px;padding:17px 18px;
   }
-  .promise li .tick{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;flex:0 0 auto}
-  .promise li.good .tick{background:var(--emerald-soft);border:1px solid rgba(62,217,164,.3)}
-  .promise li.warn .tick{background:rgba(232,193,115,.12);border:1px solid rgba(232,193,115,.3)}
-  .promise li .tick svg{width:16px;height:16px}
-  .promise li strong{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;line-height:1.6}
-  .promise li.good strong{color:#DDFBF0}
-  .promise li p{font-size:14.5px;color:var(--muted);margin-top:6px;line-height:1.75}
+  .promise li .tick{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;flex:0 0 auto}
+  .promise li.good{border-color:var(--emerald-line);background:var(--emerald-bg)}
+  .promise li.good .tick{background:#D1FAE5;border:1px solid #6EE7B7}
+  .promise li.warn{border-color:#FDE68A;background:#FFFBEB}
+  .promise li.warn .tick{background:#FEF3C7;border:1px solid #FCD34D}
+  .promise li .tick svg{width:17px;height:17px}
+  .promise li strong{display:block;font-size:16.5px;font-weight:800;letter-spacing:-.02em;line-height:1.6;color:var(--ink)}
+  .promise li.good strong{color:#065F46}
+  .promise li.warn strong{color:#78350F}
+  .promise li p{font-size:15px;color:var(--muted);margin-top:6px;line-height:1.75}
 
   /* steps */
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .step{
-    background:linear-gradient(180deg,#111B2C,#0D1624);
+    background:#FFFFFF;
     border:1px solid var(--line);border-radius:var(--radius);
-    padding:26px 22px 24px;
+    padding:28px 22px 26px;
+    box-shadow:var(--shadow-sm);
   }
   .step .no{
-    font-size:14px;font-weight:900;letter-spacing:.04em;color:var(--gold-strong);
+    font-size:15px;font-weight:900;letter-spacing:.02em;color:#FFFFFF;
     display:inline-flex;align-items:center;justify-content:center;
-    width:36px;height:36px;border-radius:10px;
-    border:1px solid rgba(232,193,115,.35);background:var(--gold-soft);margin-bottom:14px;
+    width:38px;height:38px;border-radius:11px;
+    background:linear-gradient(145deg,var(--blue-600),var(--blue-700));
+    box-shadow:0 6px 14px -8px rgba(37,99,235,.8);
+    margin-bottom:14px;
   }
-  .step h3{font-size:17.5px;font-weight:800;letter-spacing:-.03em;line-height:1.5;margin-bottom:8px}
-  .step p{font-size:15px;color:var(--muted);line-height:1.75}
+  .step h3{font-size:18px;font-weight:800;letter-spacing:-.03em;line-height:1.5;margin-bottom:8px;color:var(--ink)}
+  .step p{font-size:15.5px;color:var(--muted);line-height:1.75}
+  .step p b{color:var(--ink)}
   .step .tag{
-    display:inline-block;margin-top:14px;font-size:13px;font-weight:700;
-    color:var(--emerald);background:var(--emerald-soft);border:1px solid rgba(62,217,164,.25);
-    padding:4px 10px;border-radius:999px;
+    display:inline-block;margin-top:14px;font-size:13px;font-weight:800;
+    color:var(--blue-700);background:var(--blue-50);border:1px solid var(--blue-100);
+    padding:4px 11px;border-radius:999px;
   }
 
   /* ---------- form ---------- */
-  .form-sec{padding:66px 0 72px;background:
-      radial-gradient(760px 380px at 50% 0%,rgba(232,193,115,.09),transparent 70%),
-      #0A111D;}
+  .form-sec{padding:68px 0 74px;background:
+      radial-gradient(760px 380px at 50% 0%,rgba(37,99,235,.07),transparent 70%),
+      var(--surface-2);
+    border-top:1px solid var(--line);}
   .form-card{
     max-width:760px;margin:0 auto;
-    background:linear-gradient(180deg,#121C2E,#0C1524);
+    background:#FFFFFF;
     border:1px solid var(--line);
     border-radius:24px;
-    padding:clamp(22px,4vw,40px);
+    padding:clamp(22px,4vw,42px);
     box-shadow:var(--shadow);
   }
   .form-card .fhead{margin-bottom:26px}
   .form-card .fhead h2{font-size:clamp(22px,3.4vw,29px)}
-  .form-card .fhead p{color:var(--muted);font-size:15px;margin-top:10px;line-height:1.8}
+  .form-card .fhead p{color:var(--muted);font-size:15.5px;margin-top:10px;line-height:1.8}
+  .form-card .fhead p b{color:var(--blue-700);font-weight:800}
   .count-badge{
     display:inline-flex;align-items:center;gap:7px;margin-top:14px;
-    font-size:13.5px;font-weight:800;color:#0B1220;background:var(--gold);
-    border-radius:999px;padding:5px 13px;
+    font-size:13.5px;font-weight:800;color:#FFFFFF;background:var(--emerald);
+    border-radius:999px;padding:6px 14px;
   }
   .fg{margin-bottom:22px}
-  .lbl{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;color:#EDF2F9}
-  .lbl em{font-style:normal;color:var(--gold);margin-left:3px}
-  .hint{display:block;font-size:13.5px;color:var(--muted-2);margin-top:8px;line-height:1.65}
+  .lbl{display:block;font-size:16.5px;font-weight:800;letter-spacing:-.02em;margin-bottom:9px;color:var(--ink)}
+  .lbl em{font-style:normal;color:var(--blue-600);margin-left:3px}
+  .opt{font-weight:600;color:var(--muted-2)}
+  .hint{display:block;font-size:14px;color:var(--muted-2);margin-top:8px;line-height:1.65}
   .inp,.ta{
-    width:100%;font-family:inherit;font-size:17px;color:#F1F5FB;
-    background:#0A121E;border:1px solid rgba(255,255,255,.14);
+    width:100%;font-family:inherit;font-size:17px;color:var(--ink);
+    background:#FFFFFF;border:1.5px solid var(--line-strong);
     border-radius:13px;padding:16px 16px;
     transition:border-color .15s ease,box-shadow .15s ease,background .15s ease;
     -webkit-appearance:none;appearance:none;
   }
-  .inp::placeholder,.ta::placeholder{color:#69768C}
+  .inp::placeholder,.ta::placeholder{color:#94A3B8}
   .inp:focus,.ta:focus{
-    outline:none;border-color:rgba(232,193,115,.7);
-    background:#0C1524;
-    box-shadow:0 0 0 5px rgba(232,193,115,.13);
+    outline:none;border-color:var(--blue-600);
+    background:#FFFFFF;
+    box-shadow:0 0 0 5px rgba(37,99,235,.13);
   }
   .ta{min-height:110px;resize:vertical;line-height:1.7}
   .chk-list{display:grid;gap:10px}
   .chk{
     display:flex;align-items:center;gap:12px;
-    background:#0A121E;border:1px solid rgba(255,255,255,.12);
+    background:#FFFFFF;border:1.5px solid var(--line);
     border-radius:13px;padding:15px 15px;cursor:pointer;
     transition:border-color .15s,background .15s;
-    font-size:16px;font-weight:650;
+    font-size:16px;font-weight:700;color:var(--ink);
   }
-  .chk:hover{border-color:rgba(255,255,255,.22)}
+  .chk:hover{border-color:var(--line-strong);background:var(--surface-2)}
   .chk input{
     -webkit-appearance:none;appearance:none;
     width:22px;height:22px;flex:0 0 auto;border-radius:6px;
-    border:2px solid #54617A;background:#0B1420;
+    border:2px solid var(--line-strong);background:#FFFFFF;
     position:relative;cursor:pointer;transition:.15s;
   }
-  .chk input:checked{background:var(--gold);border-color:var(--gold)}
+  .chk input:checked{background:var(--blue-600);border-color:var(--blue-600)}
   .chk input:checked::after{
     content:"";position:absolute;left:6.5px;top:2.5px;
-    width:6px;height:12px;border:solid #0B1220;border-width:0 2.5px 2.5px 0;transform:rotate(45deg);
+    width:6px;height:12px;border:solid #FFFFFF;border-width:0 2.5px 2.5px 0;transform:rotate(45deg);
   }
-  .chk:has(input:checked){border-color:rgba(232,193,115,.6);background:rgba(232,193,115,.08)}
-  .chk:has(input:focus-visible){box-shadow:0 0 0 5px rgba(232,193,115,.16)}
+  .chk:has(input:checked){border-color:var(--blue-500);background:var(--blue-50)}
+  .chk:has(input:focus-visible){box-shadow:0 0 0 5px rgba(37,99,235,.16)}
   .submit-row{margin-top:28px}
   .btn-submit{width:100%;font-size:19px;padding:21px 24px;border-radius:15px}
   .form-foot{
     margin-top:16px;font-size:14px;color:var(--muted-2);line-height:1.8;text-align:center;
   }
-  .form-foot b{color:#C9D3E1}
+  .form-foot b{color:var(--ink)}
   .err{
-    display:none;margin-top:10px;font-size:15px;color:#FFB4A8;
-    background:rgba(255,120,100,.10);border:1px solid rgba(255,120,100,.28);
+    display:none;margin-top:10px;font-size:15px;color:#991B1B;
+    background:#FEF2F2;border:1px solid #FECACA;
     border-radius:11px;padding:12px 14px;
   }
   .err.show{display:block}
@@ -400,119 +427,127 @@
   .done-box{display:none;padding:8px 0 4px}
   .done-top{text-align:center;margin-bottom:26px}
   .done-box .ok{
-    width:68px;height:68px;border-radius:50%;margin:0 auto 18px;
-    background:var(--emerald-soft);border:1px solid rgba(62,217,164,.4);
+    width:70px;height:70px;border-radius:50%;margin:0 auto 18px;
+    background:var(--emerald-bg);border:2px solid var(--emerald-line);
     display:grid;place-items:center;
   }
-  .done-box .ok svg{width:32px;height:32px}
-  .done-box h3{font-size:24px;font-weight:850;letter-spacing:-.03em;margin-bottom:10px}
+  .done-box .ok svg{width:34px;height:34px}
+  .done-box h3{font-size:25px;font-weight:900;letter-spacing:-.03em;margin-bottom:10px;color:var(--ink)}
   .done-box .dsub{color:var(--muted);font-size:16px;line-height:1.8;max-width:520px;margin:0 auto}
+  .done-box .dsub b{color:var(--ink)}
   .confirmed{
     display:none;margin:14px auto 0;max-width:480px;
-    font-size:14.5px;font-weight:750;color:#B9F3DD;
-    background:rgba(62,217,164,.10);border:1px solid rgba(62,217,164,.3);
+    font-size:14.5px;font-weight:800;color:#065F46;
+    background:var(--emerald-bg);border:1px solid var(--emerald-line);
     border-radius:999px;padding:8px 14px;
   }
   .confirmed.show{display:inline-block}
   .method{
     border-radius:18px;padding:clamp(18px,3vw,26px);margin-bottom:14px;
   }
-  .method-1{background:rgba(254,229,0,.06);border:1px solid rgba(254,229,0,.35)}
-  .method-2{background:rgba(255,255,255,.035);border:1px solid var(--line)}
+  .method-1{background:#FFFBEB;border:1.5px solid #FDE68A}
+  .method-2{background:var(--surface-2);border:1.5px solid var(--line)}
   .m-num{
-    display:inline-block;font-size:12.5px;font-weight:900;letter-spacing:.08em;
+    display:inline-block;font-size:12.5px;font-weight:900;letter-spacing:.06em;
     border-radius:999px;padding:4px 12px;margin-bottom:12px;
   }
   .method-1 .m-num{background:var(--kakao);color:#191919}
-  .method-2 .m-num{background:rgba(255,255,255,.14);color:#DCE4EF}
-  .method h4{font-size:20px;font-weight:850;letter-spacing:-.03em;line-height:1.45;margin-bottom:10px}
-  .method h4 .fast{font-size:14.5px;font-weight:800;color:#FFE873;letter-spacing:0}
-  .method p{font-size:15.5px;color:#C8D2E0;line-height:1.85;margin-top:12px}
-  .method p b{color:#fff}
+  .method-2 .m-num{background:var(--blue-600);color:#FFFFFF}
+  .method h4{font-size:20px;font-weight:900;letter-spacing:-.03em;line-height:1.45;margin-bottom:10px;color:var(--ink)}
+  .method h4 .fast{font-size:14.5px;font-weight:800;color:#B45309;letter-spacing:0}
+  .method p{font-size:15.5px;color:var(--muted);line-height:1.85;margin-top:12px}
+  .method p b{color:var(--ink)}
   .method .btn{margin-top:4px}
   .kakao-soon{
-    background:rgba(232,193,115,.12);border:1px dashed rgba(232,193,115,.45);
+    background:#FFFFFF;border:1.5px dashed #FCD34D;
     border-radius:14px;padding:16px;font-size:15.5px;font-weight:700;
-    color:#F6E7C6;line-height:1.75;text-align:center;
+    color:#78350F;line-height:1.75;text-align:center;
   }
 
   /* referral */
-  .referral{padding:0 0 66px}
+  .referral{padding:0 0 68px}
   .ref-card{
     position:relative;overflow:hidden;
     border-radius:22px;
-    border:1px solid rgba(62,217,164,.28);
+    border:1.5px solid var(--emerald-line);
     background:
-      radial-gradient(560px 240px at 88% 0%,rgba(62,217,164,.16),transparent 70%),
-      linear-gradient(180deg,#0F2330,#0B1A22);
+      radial-gradient(520px 220px at 88% 0%,rgba(16,185,129,.14),transparent 70%),
+      linear-gradient(180deg,#F0FDF9,#ECFDF5);
     padding:clamp(24px,4vw,38px);
     display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center;
   }
   .ref-card .rtag{
-    display:inline-block;font-size:12.5px;font-weight:800;letter-spacing:.08em;color:var(--emerald);
-    border:1px solid rgba(62,217,164,.35);border-radius:999px;padding:5px 11px;margin-bottom:13px;
+    display:inline-block;font-size:12.5px;font-weight:800;letter-spacing:.06em;color:#047857;
+    background:#FFFFFF;border:1px solid var(--emerald-line);border-radius:999px;padding:5px 12px;margin-bottom:13px;
   }
-  .ref-card h3{font-size:clamp(20px,3.1vw,27px);font-weight:850;letter-spacing:-.04em;line-height:1.45}
-  .ref-card h3 span{color:var(--emerald)}
-  .ref-card p{color:#B6CBD8;font-size:15px;line-height:1.8;margin-top:10px;max-width:580px}
+  .ref-card h3{font-size:clamp(20px,3.1vw,27px);font-weight:900;letter-spacing:-.04em;line-height:1.45;color:var(--ink)}
+  .ref-card h3 span{color:var(--emerald-strong)}
+  .ref-card p{color:#365A4F;font-size:15.5px;line-height:1.8;margin-top:10px;max-width:580px}
+  .ref-card p b{color:#047857}
   .ref-amount{
     text-align:center;flex:0 0 auto;
-    border:1px dashed rgba(62,217,164,.35);border-radius:18px;
-    padding:18px 24px;background:rgba(62,217,164,.07);
+    border:1.5px dashed #6EE7B7;border-radius:18px;
+    padding:18px 26px;background:#FFFFFF;
+    box-shadow:var(--shadow-sm);
   }
-  .ref-amount b{display:block;font-size:clamp(26px,4vw,36px);font-weight:900;color:var(--emerald);letter-spacing:-.05em;line-height:1.1}
-  .ref-amount span{display:block;font-size:12.5px;color:#9CC3B7;margin-top:4px}
+  .ref-amount b{display:block;font-size:clamp(26px,4vw,36px);font-weight:900;color:var(--emerald-strong);letter-spacing:-.05em;line-height:1.1}
+  .ref-amount span{display:block;font-size:12.5px;color:#047857;margin-top:5px;font-weight:700}
 
   /* FAQ */
   .faq{display:grid;gap:10px;max-width:800px;margin:0 auto}
   details{
-    background:linear-gradient(180deg,#111B2C,#0D1624);
+    background:#FFFFFF;
     border:1px solid var(--line);border-radius:14px;overflow:hidden;
+    box-shadow:var(--shadow-sm);
   }
   summary{
-    list-style:none;cursor:pointer;padding:18px 20px;
-    font-size:16px;font-weight:750;letter-spacing:-.02em;
+    list-style:none;cursor:pointer;padding:19px 20px;
+    font-size:16.5px;font-weight:800;letter-spacing:-.02em;color:var(--ink);
     display:flex;align-items:center;justify-content:space-between;gap:14px;
   }
   summary::-webkit-details-marker{display:none}
   summary::after{
-    content:"+";font-size:21px;font-weight:500;color:var(--gold-strong);
+    content:"+";font-size:22px;font-weight:600;color:var(--blue-600);
     flex:0 0 auto;line-height:1;transition:transform .18s ease;
   }
+  details[open] summary{background:var(--blue-50)}
   details[open] summary::after{transform:rotate(45deg)}
-  details .ans{padding:0 20px 19px;font-size:15px;color:var(--muted);line-height:1.85}
-  details .ans b{color:#E9EEF6}
+  details .ans{padding:0 20px 20px;font-size:15.5px;color:var(--muted);line-height:1.85}
+  details .ans b{color:var(--ink)}
 
   /* footer */
-  footer{background:#070C15;border-top:1px solid var(--line);padding:40px 0 96px}
+  footer{background:var(--surface-2);border-top:1px solid var(--line);padding:42px 0 96px}
   .foot-top{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:flex-start;padding-bottom:24px;border-bottom:1px solid var(--line)}
-  .foot-brand{font-weight:850;font-size:16px;letter-spacing:-.03em;display:flex;align-items:center;gap:9px}
+  .foot-brand{font-weight:900;font-size:16px;letter-spacing:-.03em;display:flex;align-items:center;gap:10px;color:var(--ink)}
   .foot-brand .mark{
-    width:28px;height:28px;border-radius:8px;display:grid;place-items:center;
-    background:linear-gradient(145deg,#1B2942,#0E1726);border:1px solid rgba(232,193,115,.35);
+    width:30px;height:30px;border-radius:9px;display:grid;place-items:center;
+    background:linear-gradient(145deg,#3B82F6,#1D4ED8);
   }
-  .foot-brand .mark svg{width:17px;height:17px}
+  .foot-brand .mark svg{width:18px;height:18px}
   .foot-brand p{font-weight:500;font-size:13px;color:var(--muted-2);margin-top:5px;letter-spacing:0;line-height:1.6}
   .biz{font-size:13px;color:var(--muted-2);line-height:1.9}
-  .biz b{color:#A6B3C6;font-weight:600}
-  .biz .placeholder{color:#6B5B37;border-bottom:1px dashed rgba(232,193,115,.35);cursor:help}
-  .foot-bottom{margin-top:20px;font-size:12.5px;color:#67738A;line-height:1.85}
+  .biz b{color:var(--muted);font-weight:700}
+  .biz .placeholder{color:#94A3B8;border-bottom:1px dashed var(--line-strong);cursor:help}
+  .foot-bottom{margin-top:20px;font-size:12.5px;color:var(--muted-2);line-height:1.85}
   .foot-bottom p+p{margin-top:5px}
+  .foot-bottom b{color:var(--muted)}
   .foot-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;font-size:13px}
   .foot-links[hidden]{display:none!important}
-  .foot-links a{color:#94A1B5;border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:1px}
+  .foot-links a{color:var(--blue-700);border-bottom:1px solid var(--blue-line);padding-bottom:1px}
 
   /* sticky mobile cta */
   .sticky-cta{
     position:fixed;left:0;right:0;bottom:0;z-index:60;
     padding:10px 14px calc(10px + env(safe-area-inset-bottom));
-    background:linear-gradient(180deg,rgba(7,12,21,.55),rgba(7,12,21,.96) 42%);
-    border-top:1px solid rgba(255,255,255,.07);
+    background:linear-gradient(180deg,rgba(255,255,255,.72),rgba(255,255,255,.98) 46%);
+    border-top:1px solid var(--line);
+    box-shadow:0 -8px 24px -18px rgba(15,23,42,.4);
     transform:translateY(120%);transition:transform .25s ease;
     display:none;
   }
   .sticky-cta.show{transform:translateY(0)}
   .sticky-cta .btn{width:100%;padding:16px 20px;font-size:16.5px;border-radius:13px}
+  .sticky-cta .btn-gold{color:#FFFFFF}
 
   @media (max-width:860px){
     .cards3,.steps{grid-template-columns:1fr}
@@ -520,8 +555,8 @@
     .ref-card{grid-template-columns:1fr;text-align:left}
     .ref-amount{display:inline-block;text-align:center;justify-self:start}
     .sticky-cta{display:block}
-    .hero{padding:42px 0 38px}
-    .sec{padding:50px 0}
+    .hero{padding:44px 0 40px}
+    .sec{padding:52px 0}
     footer{padding-bottom:104px}
     .top-link{display:none}
     .q-row .k{flex:0 0 76px}
@@ -543,13 +578,13 @@
   <div class="wrap">
     <a class="brand" href="#top" aria-label="번호 없는 내 차 진짜 견적소">
       <span class="mark" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none"><path d="M5 14l1.2-3.4A2 2 0 0 1 8.1 9.2h7.8a2 2 0 0 1 1.9 1.4L19 14" stroke="#E8C173" stroke-width="1.6" stroke-linecap="round"/><rect x="3.6" y="13.6" width="16.8" height="4.4" rx="1.9" fill="#E8C173"/><circle cx="7.4" cy="18" r="1.5" fill="#0B1220"/><circle cx="16.6" cy="18" r="1.5" fill="#0B1220"/></svg>
+        <svg viewBox="0 0 24 24" fill="none"><path d="M5 14l1.2-3.4A2 2 0 0 1 8.1 9.2h7.8a2 2 0 0 1 1.9 1.4L19 14" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round"/><rect x="3.6" y="13.6" width="16.8" height="4.4" rx="1.9" fill="#FFFFFF"/><circle cx="7.4" cy="18" r="1.5" fill="#1D4ED8"/><circle cx="16.6" cy="18" r="1.5" fill="#1D4ED8"/></svg>
       </span>
       <span>번호 없는 진짜 견적소<small>전화번호는 받지 않습니다</small></span>
     </a>
     <div class="top-right">
-      <a class="top-link" href="#lookup">🔍 내 차 가격 확인</a>
-      <a class="top-cta" href="#apply">무료 견적 신청</a>
+      <a class="top-link" href="#lookup">🔍 매입가 확인</a>
+      <a class="top-cta" href="#apply">견적 신청하기</a>
     </div>
   </div>
 </header>
@@ -567,13 +602,13 @@
       </h1>
 
       <p class="sub">
-        영업전화 <b>0통</b> · 10년 경력 딜러 <b>직접 매입</b> · 인천/경기/전국 <b>무료 출장 &amp; 탁송</b><br>
+        영업전화 <b>0통</b> · 10년 경력 딜러 <b>직접 매입</b> · 인천·경기·전국 <b>출장 &amp; 탁송 가능</b><br>
         차량 정보와 차량번호만 적어주세요. 딜러가 직접 확인한 뒤, <b>이 홈페이지에서 차량번호로 바로</b> 가격을 확인하실 수 있습니다.
       </p>
 
       <div class="hero-actions">
-        <a class="btn btn-gold" href="#apply">무료로 내 차 가격 알아보기
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#10161f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <a class="btn btn-primary" href="#apply">내 차 매입가 알아보기
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
         <a class="btn btn-ghost" href="#lookup">🔍 이미 신청했다면? 가격 확인</a>
       </div>
@@ -582,7 +617,7 @@
       <div class="proof">
         <div><b>10년</b><span>중고차 매입 경력</span></div>
         <div><b>0통</b><span>영업·보험 전화</span></div>
-        <div><b>무료</b><span>인천·경기 출장/탁송</span></div>
+        <div><b>전국</b><span>직접 방문·탁송</span></div>
         <div><b>1~2시간</b><span>가격 확인까지</span></div>
       </div>
     </div>
@@ -592,20 +627,20 @@
   <section class="sec sec-alt" id="lookup">
     <div class="wrap">
       <div class="sec-head">
-        <span class="kicker">내 차 가격 확인</span>
-        <h2>🔍 내 차 가격 확인하기</h2>
-        <p>이미 신청하셨다면, <b style="color:#E9EEF6">차량번호만</b> 적고 버튼을 눌러주세요.<br>딜러가 금액을 적어두면 여기에 바로 뜹니다.</p>
+        <span class="kicker">내 차 매입가 확인</span>
+        <h2>🔍 내 차 매입가 확인하기</h2>
+        <p>이미 신청하셨다면, <b>차량번호만</b> 적고 버튼을 눌러주세요.<br>딜러가 금액을 적어두면 여기에 바로 뜹니다.</p>
       </div>
 
       <div class="lookup-card">
-        <p class="lk-lead">신청하실 때 적으신 <b style="color:#fff">차량번호</b>를 그대로 적어주세요. 띄어쓰기는 하셔도, 안 하셔도 됩니다.</p>
+        <p class="lk-lead">신청하실 때 적으신 <b>차량번호</b>를 그대로 적어주세요. 띄어쓰기는 하셔도, 안 하셔도 됩니다.</p>
 
         <div class="lk-field">
           <label class="lk-label" for="lk-plate">차량번호</label>
           <input class="lk-input" id="lk-plate" type="text" placeholder="예: 12가 3456" autocomplete="off" spellcheck="false" inputmode="text">
         </div>
 
-        <button class="btn btn-gold lk-btn" type="button" id="lk-btn">🔍 내 차 가격 확인</button>
+        <button class="btn btn-primary lk-btn" type="button" id="lk-btn">🔍 내 차 매입가 확인</button>
         <p class="lk-hint">신청한 지 1~2시간이 지나도 금액이 안 보이면, 딜러가 아직 확인 중입니다. 조금 뒤에 다시 눌러주세요.</p>
 
         <div class="lk-result" id="lk-result" role="status" aria-live="polite"></div>
@@ -625,21 +660,21 @@
       <div class="cards3">
         <div class="card">
           <span class="ic" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none"><path d="M4.5 7.5c0-1.1.9-2 2-2h2.2c.6 0 1.1.4 1.3 1l.8 2.4c.2.6 0 1.2-.5 1.6l-1.3 1c1 2 2.6 3.6 4.6 4.6l1-1.3c.4-.5 1-.7 1.6-.5l2.4.8c.6.2 1 .7 1 1.3v2.2c0 1.1-.9 2-2 2C10.1 20.6 4.5 15 4.5 7.5Z" stroke="#E8C173" stroke-width="1.6" stroke-linejoin="round"/><path d="M15 4.5l5 5M20 4.5l-5 5" stroke="#E8C173" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4.5 7.5c0-1.1.9-2 2-2h2.2c.6 0 1.1.4 1.3 1l.8 2.4c.2.6 0 1.2-.5 1.6l-1.3 1c1 2 2.6 3.6 4.6 4.6l1-1.3c.4-.5 1-.7 1.6-.5l2.4.8c.6.2 1 .7 1 1.3v2.2c0 1.1-.9 2-2 2C10.1 20.6 4.5 15 4.5 7.5Z" stroke="#2563EB" stroke-width="1.7" stroke-linejoin="round"/><path d="M15 4.5l5 5M20 4.5l-5 5" stroke="#2563EB" stroke-width="1.7" stroke-linecap="round"/></svg>
           </span>
           <h3>영업전화 0통</h3>
           <p>번호를 남기지 않으니 보험·렌트·다른 업체 영업 전화가 갈 곳이 없습니다.</p>
         </div>
         <div class="card">
           <span class="ic" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="5.5" width="17" height="13" rx="2.4" stroke="#E8C173" stroke-width="1.6"/><path d="M7 10.5h10M7 14h6" stroke="#E8C173" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="5.5" width="17" height="13" rx="2.4" stroke="#2563EB" stroke-width="1.7"/><path d="M7 10.5h10M7 14h6" stroke="#2563EB" stroke-width="1.7" stroke-linecap="round"/></svg>
           </span>
           <h3>이 홈페이지에서 바로 확인</h3>
-          <p>이메일도, 카톡 ID도 받지 않습니다. 위에 있는 <b style="color:#E9EEF6">[내 차 가격 확인]</b>에 차량번호만 넣으면 가격을 바로 보실 수 있어요.</p>
+          <p>이메일도, 카톡 ID도 받지 않습니다. 위에 있는 <b>[내 차 매입가 확인]</b>에 차량번호만 넣으면 가격을 바로 보실 수 있어요.</p>
         </div>
         <div class="card">
           <span class="ic" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3.5l7 2.7v5.3c0 4.2-2.9 7.3-7 8.9-4.1-1.6-7-4.7-7-8.9V6.2l7-2.7Z" stroke="#E8C173" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12l2.2 2.2L15.2 10" stroke="#3ED9A4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3.5l7 2.7v5.3c0 4.2-2.9 7.3-7 8.9-4.1-1.6-7-4.7-7-8.9V6.2l7-2.7Z" stroke="#2563EB" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 12l2.2 2.2L15.2 10" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </span>
           <h3>차량번호는 조회 후 폐기</h3>
           <p>사고·침수 이력 확인에만 쓰고, 견적 안내가 끝나면 남기지 않습니다.</p>
@@ -659,7 +694,7 @@
         <ul>
           <li class="good">
             <span class="tick" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4.2L19 7" stroke="#3ED9A4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4.2L19 7" stroke="#059669" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </span>
             <div>
               <strong>생활 스크래치·자잘한 문콕·연식 세월감은 감가 없습니다!</strong>
@@ -668,7 +703,7 @@
           </li>
           <li class="warn">
             <span class="tick" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M12 4.8l7.4 12.6a1.4 1.4 0 0 1-1.2 2.1H5.8a1.4 1.4 0 0 1-1.2-2.1L12 4.8Z" stroke="#E8C173" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 10v3.4" stroke="#E8C173" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="16.2" r=".9" fill="#E8C173"/></svg>
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 4.8l7.4 12.6a1.4 1.4 0 0 1-1.2 2.1H5.8a1.4 1.4 0 0 1-1.2-2.1L12 4.8Z" stroke="#B45309" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 10v3.4" stroke="#B45309" stroke-width="1.9" stroke-linecap="round"/><circle cx="12" cy="16.2" r=".9" fill="#B45309"/></svg>
             </span>
             <div>
               <strong>단, 실제 상태가 다를 경우에만 기준대로 정직하게 다시 계산합니다.</strong>
@@ -693,7 +728,7 @@
         <div class="step">
           <span class="no">1</span>
           <h3>신청서에 6가지만 적기</h3>
-          <p>차종·연식, 주행거리, 차량번호, 사는 지역, 차 상태, 특이사항. <b style="color:#E9EEF6">전화번호는 받지 않습니다.</b></p>
+          <p>차종·연식, 주행거리, 차량번호, 사는 지역, 차 상태, 특이사항. <b>전화번호는 받지 않습니다.</b></p>
           <span class="tag">약 30초</span>
         </div>
         <div class="step">
@@ -705,7 +740,7 @@
         <div class="step">
           <span class="no">3</span>
           <h3>홈페이지에서 차량번호로 확인</h3>
-          <p>위 <b style="color:#E9EEF6">[내 차 가격 확인]</b> 칸에 차량번호를 넣으면 예상 매입가가 화면에 뜹니다.</p>
+          <p>위 <b>[내 차 매입가 확인]</b> 칸에 차량번호를 넣으면 예상 매입가가 화면에 뜹니다.</p>
           <span class="tag">언제든 다시 확인</span>
         </div>
       </div>
@@ -718,7 +753,7 @@
       <div class="form-card">
         <div class="fhead">
           <h2>내 차 진짜 매입가 신청서</h2>
-          <p>아래 <b style="color:var(--gold)">6가지</b>만 채워주시면 됩니다. <b style="color:var(--gold)">전화번호·이메일 칸은 없습니다.</b></p>
+          <p>아래 <b>6가지</b>만 채워주시면 됩니다. <b>전화번호·이메일 칸은 없습니다.</b></p>
           <span class="count-badge">✍️ 약 30초면 끝나요</span>
         </div>
 
@@ -753,7 +788,7 @@
           <div class="fg">
             <label class="lbl" for="f-area">4. 사는 지역<em>*</em></label>
             <input class="inp" id="f-area" name="entry.1850396491" type="text" placeholder="예: 인천 남동구, 경기 양주" required autocomplete="off">
-            <span class="hint">출장·탁송이 가능한 곳인지 확인하는 데 씁니다. (인천·경기 전 지역 무료)</span>
+            <span class="hint">출장·탁송이 가능한 곳인지 확인하는 데 씁니다. (인천·경기·전국 출장 &amp; 탁송 가능)</span>
           </div>
 
           <div class="fg">
@@ -769,7 +804,7 @@
           </div>
 
           <div class="fg">
-            <label class="lbl" for="f-note">6. 특이사항 <span style="font-weight:600;color:#8A97AC">(안 적으셔도 됩니다)</span></label>
+            <label class="lbl" for="f-note">6. 특이사항 <span class="opt">(안 적으셔도 됩니다)</span></label>
             <textarea class="ta" id="f-note" name="entry.581546302" placeholder="수리한 곳, 교환한 부위, 급하게 팔아야 하는 사정 등 편하게 적어주세요."></textarea>
             <span class="hint">지인 차를 소개하실 때는 ‘지인 소개’라고 적어주세요.</span>
           </div>
@@ -777,19 +812,19 @@
           <p class="err" id="form-err">5번 ‘차 상태 솔직 체크’에서 하나 이상 골라주세요.</p>
 
           <div class="submit-row">
-            <button class="btn btn-gold btn-submit" type="submit" id="submit-btn">무료로 내 차 가격 알아보기</button>
+            <button class="btn btn-primary btn-submit" type="submit" id="submit-btn">내 차 매입가 알아보기</button>
           </div>
 
           <p class="form-foot">
             제출하시면 딜러에게 바로 전달됩니다.<br>
-            <b>전화·문자로 연락드리지 않습니다.</b> 가격은 위 [내 차 가격 확인]에서 차량번호로 보실 수 있어요.
+            <b>전화·문자로 연락드리지 않습니다.</b> 가격은 위 [내 차 매입가 확인]에서 차량번호로 보실 수 있어요.
           </p>
         </form>
 
         <div class="done-box" id="done-box">
           <div class="done-top">
             <div class="ok" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4.2L19 7" stroke="#3ED9A4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.2 4.2L19 7" stroke="#059669" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </div>
             <h3>신청이 접수되었습니다</h3>
             <p class="dsub">아래 <b>두 가지 방법</b> 중 편한 방법으로 내 차 가격을 확인하세요.</p>
@@ -810,8 +845,8 @@
           <div class="method method-2">
             <span class="m-num">방법 2</span>
             <h4>카톡이 어려우면? 이 화면에서 바로 보기!</h4>
-            <p>잠시 뒤(<b>1~2시간 후</b>) 이 홈페이지에 다시 오셔서 <b>[ 내 차 가격 확인 ]</b> 칸에 <b>차량번호</b>만 적으시면, 예상 매입가가 화면에 바로 뜹니다!</p>
-            <a class="btn btn-ghost" href="#lookup" id="go-lookup">🔍 [내 차 가격 확인] 화면으로 가기</a>
+            <p>잠시 뒤(<b>1~2시간 후</b>) 이 홈페이지에 다시 오셔서 <b>[ 내 차 매입가 확인 ]</b> 칸에 <b>차량번호</b>만 적으시면, 예상 매입가가 화면에 바로 뜹니다!</p>
+            <a class="btn btn-ghost" href="#lookup" id="go-lookup">🔍 [내 차 매입가 확인] 화면으로 가기</a>
           </div>
         </div>
       </div>
@@ -825,7 +860,7 @@
         <div>
           <span class="rtag">지인 소개 리워드</span>
           <h3>내 차 아니어도 OK!<br><span>주변에 차 파실 분</span> 소개해 주세요</h3>
-          <p>소개해 주신 차량으로 매입이 성사되면 <b style="color:#3ED9A4">소개비 10만 원</b>을 바로 보내드립니다. 신청서 ‘특이사항’에 <b style="color:#DDEAE6">지인 소개</b>라고 적어주시면 확인해 드려요.</p>
+          <p>소개해 주신 차량으로 매입이 성사되면 <b>소개비 10만 원</b>을 바로 보내드립니다. 신청서 ‘특이사항’에 <b>지인 소개</b>라고 적어주시면 확인해 드려요.</p>
         </div>
         <div class="ref-amount">
           <b>10만 원</b>
@@ -845,11 +880,11 @@
       <div class="faq">
         <details>
           <summary>정말 전화 안 오나요?</summary>
-          <div class="ans">네. 신청서에 전화번호 칸도, 이메일 칸도 없습니다. 가격은 이 홈페이지 <b>[내 차 가격 확인]</b>에서 차량번호로 직접 보시고, 연락은 원하실 때만 주세요.</div>
+          <div class="ans">네. 신청서에 전화번호 칸도, 이메일 칸도 없습니다. 가격은 이 홈페이지 <b>[내 차 매입가 확인]</b>에서 차량번호로 직접 보시고, 연락은 원하실 때만 주세요.</div>
         </details>
         <details>
           <summary>가격은 언제 볼 수 있나요?</summary>
-          <div class="ans">보통 <b>1~2시간</b> 안에 딜러가 금액을 적어둡니다. 그 뒤에 이 페이지 <b>[내 차 가격 확인]</b>에 차량번호를 넣으면 예상 매입가와 딜러 안내가 뜹니다. 아직이면 “확인 중”이라는 안내가 나와요.</div>
+          <div class="ans">보통 <b>1~2시간</b> 안에 딜러가 금액을 적어둡니다. 그 뒤에 이 페이지 <b>[내 차 매입가 확인]</b>에 차량번호를 넣으면 예상 매입가와 딜러 안내가 뜹니다. 아직이면 “확인 중”이라는 안내가 나와요.</div>
         </details>
         <details>
           <summary>카카오톡이 없어도 되나요?</summary>
@@ -865,7 +900,7 @@
         </details>
         <details>
           <summary>출장·탁송 비용은 드나요?</summary>
-          <div class="ans">인천·경기 전 지역 <b>무료</b>입니다. 그 외 지역은 차량 상태와 일정을 확인한 뒤 비용까지 함께 안내드립니다.</div>
+          <div class="ans">인천·경기·전국 <b>출장 &amp; 탁송이 가능</b>합니다. 비용은 지역과 일정에 따라 다르니, 차량 상태와 일정을 확인한 뒤 함께 안내드립니다.</div>
         </details>
       </div>
     </div>
@@ -878,7 +913,7 @@
     <div class="foot-top">
       <div class="foot-brand">
         <span class="mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M5 14l1.2-3.4A2 2 0 0 1 8.1 9.2h7.8a2 2 0 0 1 1.9 1.4L19 14" stroke="#E8C173" stroke-width="1.6" stroke-linecap="round"/><rect x="3.6" y="13.6" width="16.8" height="4.4" rx="1.9" fill="#E8C173"/><circle cx="7.4" cy="18" r="1.5" fill="#0B1220"/><circle cx="16.6" cy="18" r="1.5" fill="#0B1220"/></svg>
+          <svg viewBox="0 0 24 24" fill="none"><path d="M5 14l1.2-3.4A2 2 0 0 1 8.1 9.2h7.8a2 2 0 0 1 1.9 1.4L19 14" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round"/><rect x="3.6" y="13.6" width="16.8" height="4.4" rx="1.9" fill="#FFFFFF"/><circle cx="7.4" cy="18" r="1.5" fill="#1D4ED8"/><circle cx="16.6" cy="18" r="1.5" fill="#1D4ED8"/></svg>
         </span>
         <div>
           번호 없는 내 차 진짜 견적소
@@ -914,7 +949,7 @@
 </footer>
 
 <a class="sticky-cta" href="#apply" id="sticky-cta">
-  <span class="btn btn-gold">전화번호 없이 30초 무료 견적</span>
+  <span class="btn btn-primary">전화번호 없이 30초 견적 신청</span>
 </a>
 
 <script>
@@ -1061,7 +1096,7 @@
   }
 
   /* ============================================================
-     [내 차 가격 확인] 조회
+     [내 차 매입가 확인] 조회
      ============================================================ */
   var lkInput = document.getElementById("lk-plate");
   var lkBtn = document.getElementById("lk-btn");
@@ -1147,7 +1182,7 @@
       var rows = (resp.table && resp.table.rows) || [];
       if (!rows.length) {
         showState("none", "입력하신 차량번호를 찾지 못했어요",
-          "번호를 다시 확인하시거나, 아래 신청서를 작성해 주세요.<br><span style=\"color:#8A97AC;font-size:14.5px\">방금 신청하셨다면 1~2시간 뒤에 다시 확인해 주세요.</span>");
+          "번호를 다시 확인하시거나, 아래 신청서를 작성해 주세요.<br><span style=\"color:#64748B;font-size:14.5px\">방금 신청하셨다면 1~2시간 뒤에 다시 확인해 주세요.</span>");
         return "none";
       }
       var r = rows[0];
@@ -1165,11 +1200,11 @@
       return "waiting";
     }).catch(function () {
       showState("err", "지금은 조회가 잠시 안 됩니다",
-        "인터넷 연결을 확인하신 뒤 잠시 후 다시 눌러주세요.<br><span style=\"color:#E7B4A8;font-size:14.5px\">계속 안 되면 신청은 그대로 접수되어 있으니, 나중에 다시 확인하시면 됩니다.</span>");
+        "인터넷 연결을 확인하신 뒤 잠시 후 다시 눌러주세요.<br><span style=\"color:#B91C1C;font-size:14.5px\">계속 안 되면 신청은 그대로 접수되어 있으니, 나중에 다시 확인하시면 됩니다.</span>");
       return "error";
     }).then(function (state) {
       lookupBusy = false;
-      if (lkBtn) { lkBtn.disabled = false; lkBtn.textContent = "🔍 내 차 가격 확인"; }
+      if (lkBtn) { lkBtn.disabled = false; lkBtn.textContent = "🔍 내 차 매입가 확인"; }
       return state;
     });
   }
@@ -1259,7 +1294,7 @@
       if (kakaoSoon) kakaoSoon.style.display = "block";
     }
 
-    // [내 차 가격 확인] 칸에 방금 적은 차량번호 채워두기
+    // [내 차 매입가 확인] 칸에 방금 적은 차량번호 채워두기
     if (lkInput && typedPlate) lkInput.value = typedPlate;
 
     // 조용히 접수 여부 확인 (안 되면 아무 것도 표시하지 않음)
